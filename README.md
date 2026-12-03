@@ -52,7 +52,7 @@ Total deals tracked: **20**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-25 | Earn2Trade: Black Week: Up to 70% Off Evaluations (code PFD) | 70% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) |
-| 2026-11-02 | Earn2Trade: 50% Off All Evaluations (code PFD) | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/) |
+| 2026-11-02 | Earn2Trade: 50% Off All Evaluations (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/) |
 | 2026-10-01 | Earn2Trade: 50% Off Challenge Pricing and $165 Bundle Package (code PFD) | 50% off | 2026-10-18 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-165-bundle/) |
 | 2026-05-26 | Earn2Trade: Memorial Day Sale: 60% Cost Reduction On Trading Challenges (code PFD) | 60% off | Ended | Memorial Day | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-memorial-day-sale-60-off/) |
 | 2026-04-29 | Earn2Trade: 60% Discount on All Subscriptions and Reduced Reset Fees (code PFD) | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-60-off-subscriptions-deal/) |

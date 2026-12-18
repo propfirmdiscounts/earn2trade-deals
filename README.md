@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Earn2Trade discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Black Week: Up to 70% Off Evaluations (code PFD)".
 
-> Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.
+> Earn2Trade's futures programmes are compared here through company information, contact details, trader reviews and official regular monthly subscription fees by account type and size. Trader Career Path, The Gauntlet Mini and Access differ in pacing, drawdown structure and progression to a funded account, so consistency, contract limits, profit split and payout terms deserve as much attention as the subscription itself. Current deals and discount codes are listed on the separate Earn2Trade deals page.
 >
 > — Earn2Trade, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/www.earn2trade.com)
 

@@ -1,36 +1,37 @@
 # Earn2Trade Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Earn2Trade discount code is PFD — 40% OFF, which can be applied on the checkout page anytime. The newest is "Access Entry 40% Off Limited Time (code PFD)".
+As of December 2026, the verified Earn2Trade discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "End-of-Year Sale, Up to 60% Off (code PFD)".
 
 > Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.
 >
 > — Earn2Trade, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/www.earn2trade.com)
 
 - Code: PFD
-- Discount: 40% off (what the code takes off the firm's newest deal; it applies to every Earn2Trade deal, whatever form that deal is stated in)
+- Discount: 60% off (what the code takes off the firm's newest deal; it applies to every Earn2Trade deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-02
-- Trustpilot: [4.5/5 (5180 reviews)](https://www.trustpilot.com/review/www.earn2trade.com)
+- Last deal published: 2026-12-28
+- Trustpilot: [4.5/5 (5179 reviews)](https://www.trustpilot.com/review/www.earn2trade.com)
 - GitHub repository: [Earn2Trade Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/earn2trade-deals)
 - Activate: [Activate Earn2Trade Discount Code](https://propfirmdiscount.com/go/earn2trade)
 - Firm page: [Earn2Trade Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/earn2trade/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Earn2Trade API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Earn2Trade deal: Access Entry 40% Off Limited Time (code PFD)
+## Latest Earn2Trade deal: End-of-Year Sale, Up to 60% Off (code PFD)
 
-- Published: 2026-12-02
-- Offer ends: Ended
-- Offer: 40% off
-- Scope: Access All Account Sizes $25K, $50K, $100K And $150K
+- Published: 2026-12-28
+- Offer ends: 2027-01-01
+- Offer: 60% off
+- Event: New Year's Eve
+- Scope: Trader Career Path, Gauntlet Mini And Access Tiers, Gauntlet Mini 50K Excluded, Livesim Fee Waived On Eligible Plans
 - Code: PFD
-- Deal page: [Earn2Trade Deal Page](https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/)
+- Deal page: [Earn2Trade Deal Page](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/)
 
 ## Earn2Trade Discount Code & Deals History FAQ
 
 **What is the Earn2Trade discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 40% off Earn2Trade challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 60% off Earn2Trade challenges and accounts.
 
 **Does the Earn2Trade discount code expire?**
 
@@ -38,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Earn2Trade deal?**
 
-**Access Entry 40% Off Limited Time (code PFD)** — published 2026-12-02. Offer ends: Ended. The offer is 40% off.
+**End-of-Year Sale, Up to 60% Off (code PFD)** — published 2026-12-28. Offer ends: 2027-01-01. The offer is 60% off.
 
 ---
 
 ## Earn2Trade Deals History
 
-Total deals tracked: **21**
+Total deals tracked: **22**
 
-### 2026 (14 deals)
+### 2026 (15 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-28 | Earn2Trade: End-of-Year Sale, Up to 60% Off (code PFD) | 60% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-end-of-year-sale-up-to-60-off/) |
 | 2026-12-02 | Earn2Trade: Access Entry 40% Off Limited Time (code PFD) | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-access-40-off-introductory/) |
 | 2026-11-25 | Earn2Trade: Black Week: Up to 70% Off Evaluations (code PFD) | 70% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) |
 | 2026-11-02 | Earn2Trade: 50% Off All Evaluations (code PFD) | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-50-off-evaluations-ladder-removed/) |

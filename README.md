@@ -9,7 +9,7 @@ As of January 2027, the verified Earn2Trade discount code is PFD — 60% OFF, wh
 - Code: PFD
 - Discount: 60% off (what the code takes off the firm's newest deal; it applies to every Earn2Trade deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-28
+- Last deal published: 2027-01-01
 - Trustpilot: [4.5/5 (5184 reviews)](https://www.trustpilot.com/review/www.earn2trade.com)
 - GitHub repository: [Earn2Trade Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/earn2trade-deals)
 - Activate: [Activate Earn2Trade Discount Code](https://propfirmdiscount.com/go/earn2trade)

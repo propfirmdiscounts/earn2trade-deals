@@ -1,6 +1,6 @@
 # Earn2Trade Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Earn2Trade discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "End-of-Year Sale, Up to 60% Off (code PFD)".
+As of January 2027, the verified Earn2Trade discount code is PFD — 60% OFF, which can be applied on the checkout page anytime. The newest is "End-of-Year Sale, Up to 60% Off (code PFD)".
 
 > Everything you need to become a professional Futures trader. Educational plans from basic to advanced and an evaluation program for getting funded by trading firms.
 >
